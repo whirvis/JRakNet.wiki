@@ -1,1 +1,1 @@
-Welcome to the JRakNet wiki! Here you will learn how to create servers using the JRakNet API that will run on the RakNet protocol used by games such as Minecraft: Pocket Edition.
+Welcome to the JRakNet wiki! Here you will learn how to create servers using the JRakNet API that will run on the RakNet protocol used by games such as Minecraft: Pocket Edition. This wiki is currently incomplete, I plan to start on this wiki soon after I tidy up the JavaDocs in JRakNet. Look to the sidebar to see what you will need to know about JRakNet :)
