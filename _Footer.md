@@ -1,1 +1,1 @@
-Copyright (c) 2016, 2017 MarfGamer
+Copyright (c) 2016, 2017 Trent "MarfGamer" Summerlin
