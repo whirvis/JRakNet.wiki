@@ -1,14 +1,25 @@
 - Home
 - Servers
   - Creating the server
-  - Using the server listener
+  - Handling server pings
+  - Blocking addresses
 - Clients
   - Creating the client
-  - Using the client listener
+  - Setting the maximum transfer unit
+  - Discovering local servers
+  - Pinging external servers
 - Sessions
-  - Using the sessions
+  - The session
+  - The server session
+  - The client session
+- The protocol
+  - The message identifier
+  - Using reliabilities correctly
+  - Retrieving connection type
+- The identifier
+  - What is an identifier?
+  - The Minecraft identifier
 - Utilities
-  - Using the packet classes
-  - Using the native maps
-  - Parsing types easily
-- Tests
+  - Checking server status
+  - Getting network card data
+  - Parsing addresses
