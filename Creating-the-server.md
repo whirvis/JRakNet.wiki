@@ -11,3 +11,5 @@ When creating the server, there are 4 main parameters that are needed to initial
 # Starting the server
 There are two ways to start the server. The first way to do so is using the `start()` method, which simply starts the server. The second way is using the `startThreaded()` method, which starts the server on it's own thread and returns the created thread. However, before starting the server, a listener must be set. This can be done using the `setListener()` method or `setListenerSelf()` method if you are extending the server.
 
+# Listening for events
+One of the most important parts of the `RakNetServer` is it's `RakNetServerListener`; which is used to listen for events related to the server. Since all we've done is start the server, the only two events that would be appropiate to go over would be the `onServerStart` and `onServerShutdown` methods. The `onServerStart` method is called when the server starts, and the `onServerShutdown` method is called when the server is stopped.
