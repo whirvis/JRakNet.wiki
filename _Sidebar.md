@@ -2,7 +2,7 @@
 - Servers
   - [Creating the server](https://github.com/JRakNet/JRakNet/wiki/Creating-the-Server)
   - [Handling server pings](https://github.com/JRakNet/JRakNet/wiki/Handling-server-pings)
-  - Blocking addresses
+  - [Blocking addresses](https://github.com/JRakNet/JRakNet/wiki/Blocking-addresses)
 - Clients
   - Creating the client
   - Setting the maximum transfer unit
