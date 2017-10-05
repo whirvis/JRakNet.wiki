@@ -19,7 +19,7 @@ In order to unblock an address, there is also only one method needed with the na
 | `address`  | `InetAddress` | Yes      | The address to unblock.
 
 # Listening for address events
-The `RakNetServerListener` has two methods related to address blocking. The first is `addressBlocked`, which is called when an address is blocked by the server.
+The `RakNetServerListener` has two methods related to address blocking. The first is `onAddressBlocked`, which is called when an address is blocked by the server.
 
 | Parameters | Type          | Definition |
 | ---------- | ------------- | ---------- |
@@ -27,7 +27,7 @@ The `RakNetServerListener` has two methods related to address blocking. The firs
 | `reason`   | `String`      | The reason the address was blocked.
 | `time`     | `long`        | How long the address was blocked in milliseconds.
 
-The next method is `addressUnblocked`, which is called when an address is unblocked by the server.
+The next method is `onAddressUnblocked`, which is called when an address is unblocked by the server.
 
 | Parameters | Type          | Definition |
 | ---------- | ------------- | ---------- |
