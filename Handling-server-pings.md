@@ -6,7 +6,7 @@ The method we will be looking at is the `handlePing()` method. This method has o
 
 | Method              | Definition |
 | ------------------- | ---------- |
-| getSender()         | Returns the address of the sender                                                               
-| getIdentifier()     | Returns the identifier that will be sent back to the client                                         
-| setIdentifier()     | Sets the identifier that will be sent back to the client                                            
-| getConnectionType() | Returns the protocol implementation of the ping sender, will most likely be either VANILLA or JRAKNET
+| getSender()         | Returns the address of the sender.                                                             
+| getIdentifier()     | Returns the identifier that will be sent back to the client.                                         
+| setIdentifier()     | Sets the identifier that will be sent back to the client.                                            
+| getConnectionType() | Returns the protocol implementation of the ping sender, will most likely be either VANILLA or JRAKNET.
