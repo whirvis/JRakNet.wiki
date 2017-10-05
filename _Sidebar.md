@@ -1,7 +1,7 @@
 - Home
 - Servers
   - [Creating the server](https://github.com/JRakNet/JRakNet/wiki/Creating-the-Server)
-  - Handling server pings
+  - [Handling server pings](https://github.com/JRakNet/JRakNet/wiki/Handling-server-pings)
   - Blocking addresses
 - Clients
   - Creating the client
