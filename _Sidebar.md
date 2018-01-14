@@ -5,9 +5,9 @@
   - [Blocking addresses](https://github.com/JRakNet/JRakNet/wiki/Blocking-addresses)
 - Clients
   - Creating the client
-  - Setting the maximum transfer unit
-  - Discovering local servers
-  - Pinging external servers
+  - Client listeners
+  - Discovering servers
+  - Connecting to the server
 - Sessions
   - The session
   - The server session
