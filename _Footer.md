@@ -1,1 +1,1 @@
-Copyright (c) 2016-2018 Trent "MarfGamer" Summerlin
+Copyright (c) 2016-2018 Trent "Whirvis" Summerlin
