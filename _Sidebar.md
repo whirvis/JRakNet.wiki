@@ -1,25 +1,28 @@
-- Home
-- Servers
-  - [Creating the server](https://github.com/JRakNet/JRakNet/wiki/Creating-the-Server)
-  - [Handling server pings](https://github.com/JRakNet/JRakNet/wiki/Handling-server-pings)
-  - [Blocking addresses](https://github.com/JRakNet/JRakNet/wiki/Blocking-addresses)
+- JRakNet
+  - What is RakNet?
+  - The packet
 - Clients
-  - Creating the client
-  - Client listeners
-  - Discovering servers
-  - Connecting to the server
-- Sessions
-  - The session
-  - The server session
-  - The client session
-- The protocol
-  - The message identifier
-  - Using reliabilities correctly
-  - Retrieving connection type
-- The identifier
-  - What is an identifier?
+  - The client
+  - The listener
+  - The maximum transfer unit
+- Discovery
+  - The discovery system
+  - Discovered servers
+  - Discovery modes
+  - The listener
+- Identifier
+  - The identifier
   - The Minecraft identifier
-- Utilities
-  - Checking server status
-  - Getting network card data
-  - Parsing addresses
+- Peers
+  - The peer
+- Protocol
+  - The protocol
+  - The connection type
+  - Reliabilities
+- Servers
+  - The server
+  - The listener
+  - The server ping
+  - The blocked address
+- Windows
+  - The Universal Windows Program (UWP)
