@@ -1,1 +1,1 @@
-Copyright (c) 2016-2019 Whirvis Ardenaur
+Copyright (c) 2016-2019 Trent "Whirvis" Summerlin
