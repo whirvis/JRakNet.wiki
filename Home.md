@@ -3,3 +3,6 @@ Welcome to the official wiki for the JRakNet API! Readers can use the contents f
 
 # Navigation
 Use the sidebar to the right to get started.
+
+# Disclaimers
+This wiki is written for [JRakNet v2.11.8](https://github.com/jraknet/JRakNet/releases/tag/v2.11.8). When a new version is released, it will be updated accordingly in due time. Old versions of this wiki will not be kept for older versions of JRakNet as all versions of JRakNet are no longer supported when a newer version comes out for practical and security reasons.
