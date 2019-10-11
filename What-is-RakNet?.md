@@ -1,5 +1,5 @@
 # What is RakNet?
-RakNet is a networking protocol developed by JenkinsSoftware. It used to be a paid for API for video games and other software that need complicated networking utilities. However, it is now free to use with its source code available on [GitHub](https://github.com/OculusVR/RakNet) thanks to its purchase by the Oculus VR company. It was originally coded in a mix of Assembly, C, and C++ (primarily C++) with a linker for usage in C#.
+RakNet is a networking protocol developed by JenkinsSoftware. It used to be a paid for API for video games and other software that need complicated networking utilities. However, it is now free to use with its source code available on [GitHub](https://github.com/OculusVR/RakNet) thanks to its purchase by the Oculus VR company. It was originally coded in a mix of Assembly, C, and C++ (primarily) with a linker for usage in C#.
 
 # Why use RakNet?
 RakNet is made for use by video games by taking advantages of the strengths of the UDP protocol and then implementing solutions for the weaknesses caused by UDP. A great example of this would be the reliability system, which will be discussed later on.
