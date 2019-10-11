@@ -1,1 +1,2 @@
-Welcome to the JRakNet wiki! Here you will learn how to use the JRakNet protocol to easily implement networking into your game using the UDP-based protocol RakNet! Please refer to the sidebar for all the files needed to get learning.
+# Welcome
+Welcome to the official wiki for the JRakNet API! Readers can use the contents found here in order to learn how to properly use JRakNet for their projects quickly and easily. If even after reading the wiki you are confused as to how to use JRakNet, feel free to create an issue on the GitHub! If there is a part of the wiki you have an issue with, feel free to create an issue about that as well. I greatly appreciate any feedback!
