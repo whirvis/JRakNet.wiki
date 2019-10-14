@@ -1,6 +1,6 @@
 - JRakNet
   - [What is RakNet?](https://github.com/jraknet/JRakNet/wiki/What-is-RakNet%3F)
-  - The packet
+  - [The packet](https://github.com/jraknet/JRakNet/wiki/The-packet)
 - Clients
   - The client
   - The listener
